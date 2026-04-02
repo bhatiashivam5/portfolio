@@ -15,7 +15,6 @@ import {
   Star,
 } from "lucide-react";
 import { Section, SectionContent } from "@/components/ui/section";
-import { cn } from "@/lib/utils";
 
 const stats = [
   { label: "Years Experience", value: "4+", icon: Star },

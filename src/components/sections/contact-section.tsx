@@ -92,7 +92,7 @@ export function ContactSection() {
               Get In <span className="text-primary">Touch</span>
             </h2>
             <p className="text-body-lg text-muted-foreground max-w-2xl mx-auto">
-              I'm always open to discussing new opportunities, interesting projects, or just having a chat about technology
+              I&apos;m always open to discussing new opportunities, interesting projects, or just having a chat about technology
             </p>
           </div>
 
@@ -184,7 +184,7 @@ export function ContactSection() {
                 <CardHeader>
                   <CardTitle>Send me a message</CardTitle>
                   <CardDescription>
-                    Fill out the form below and I'll get back to you as soon as possible.
+                    Fill out the form below and I&apos;ll get back to you as soon as possible.
                   </CardDescription>
                 </CardHeader>
                 <CardContent>
@@ -291,7 +291,7 @@ export function ContactSection() {
             <h3 className="text-2xl font-semibold mb-4">Ready to work together?</h3>
             <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
               Whether you have a project in mind, need consultation, or just want to say hello, 
-              I'd love to hear from you. Let's create something amazing together!
+              I&apos;d love to hear from you. Let&apos;s create something amazing together!
             </p>
             <Button size="lg" asChild>
               <a href="mailto:bhatiashivam35@gmail.com">

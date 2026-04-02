@@ -1,7 +1,6 @@
 "use client"
 
 import { motion } from 'framer-motion'
-import { Card, CardContent } from '@/components/ui/card'
 import { Code, Palette, Rocket, Users, Target, Award, TrendingUp, Heart } from 'lucide-react'
 
 const highlights = [
@@ -131,12 +130,12 @@ export function AboutSection() {
                 <h3 className="text-3xl font-semibold mb-8 gradient-text">My Story</h3>
                 <div className="space-y-6 text-muted-foreground">
                   <p className="leading-relaxed">
-                    I'm a frontend-focused developer with <strong>4+ years</strong> of experience building scalable,
+                    I&apos;m a frontend-focused developer with <strong>4+ years</strong> of experience building scalable,
                     high-performance web applications. My work spans aviation, banking, and government toll
                     management systems.
                   </p>
                   <p className="leading-relaxed">
-                    My strongest experience is in <strong>React.js, Next.js, and TypeScript</strong>. I'm also familiar
+                    My strongest experience is in <strong>React.js, Next.js, and TypeScript</strong>. I&apos;m also familiar
                     with <strong>Node.js, backend development, and React Native</strong>, which helps me contribute across
                     both web and product-focused teams.
                   </p>

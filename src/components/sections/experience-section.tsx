@@ -180,7 +180,7 @@ export function ExperienceSection() {
             <h3 className="text-lg md:text-xl font-semibold mb-8 text-center">Education</h3>
             
             <div className="space-y-6">
-              {education.map((edu, index) => (
+              {education.map((edu) => (
                 <Card key={edu.institution} className="border-border/50 hover:border-primary/50 transition-colors duration-300">
                   <CardHeader>
                     <div className="flex flex-col md:flex-row md:items-center md:justify-between">

@@ -3,16 +3,8 @@
 import { motion } from 'framer-motion'
 import { Button } from '@/components/ui/button'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
-import { ArrowDown, Download, Github, Linkedin, Mail, Sparkles, Code, Zap, Star } from 'lucide-react'
-import { Section, SectionContent } from '@/components/ui/section'
-import { cn } from '@/lib/utils'
-
-const stats = [
-  { label: "Years Experience", value: "4+", icon: Star },
-  { label: "Projects Completed", value: "25+", icon: Code },
-  { label: "Happy Clients", value: "15+", icon: Sparkles },
-  { label: "Technologies", value: "10+", icon: Zap }
-]
+import { ArrowDown, Download, Github, Linkedin, Mail, Sparkles, Code, Zap } from 'lucide-react'
+import { Section } from '@/components/ui/section'
 
 export function HeroSection() {
   const scrollToAbout = () => {
@@ -28,12 +20,6 @@ export function HeroSection() {
     link.click()
     document.body.removeChild(link)
   }
-
-  const socialLinks = [
-    { href: 'https://github.com/shivam-bhatia', icon: Github, label: 'GitHub' },
-    { href: 'https://linkedin.com/in/shivam-bhatia', icon: Linkedin, label: 'LinkedIn' },
-    { href: 'mailto:bhatiashivam35@gmail.com', icon: Mail, label: 'Email' }
-  ]
 
   return (
     <Section 
